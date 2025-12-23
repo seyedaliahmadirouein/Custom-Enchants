@@ -1,0 +1,15 @@
+name: CustomEnchants
+main: ce.CE
+version: 1.0.0
+api-version: 1.21
+author: seyedali2022
+
+commands:
+  customenchants:
+    description: Custom enchants root command
+    usage: /customenchants create <name> lvl <lvl> effects <...> apply <...>
+
+permissions:
+  CustomEnchants.create:
+    description: Allow creating custom enchants
+    default: op
